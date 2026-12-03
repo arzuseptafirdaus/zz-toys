@@ -1,0 +1,35 @@
+best seller -> 
+Squishy Dumpling Besar Original -> 65.000 -> stok 150
+Squishy Dumpling Sedang Original -> 45.000 -> stok 300
+Squishy Dumpling Besar Halloween Edition -> 75.000 -> stok 100
+Squishy Dumpling Besar Unicorn  -> 75.000 -> stok 1000
+Squishy Butter Original Beasar -> 75.000 -> stok 100
+Squishy Butter Sedang -> 60.000 -> stok 150
+Squishy Needoh Strawberry Besar -> 130.000 -> stok -> 75
+Squishy Needoh Pisang Besar -> 120.000 -> stok 75
+Squishy Butter Crunchy -> 110.000 -> stok 100
+Squishy Keju Besar  -> 85.000 -> stok 65
+
+Kategori Laki ->
+Kereta Rail King Kecil -> 75.000 -> stok 50
+Kereta Rail King Besar -> 150.000 -> stok 30
+Mobile Remote Lightning Mcqueen -> 150.000 -> stok 20
+Senjata Peluru Bubble -> 135.000 -> stok -> 10
+Robot Deformation -> 65.000 -> stok 100
+Mobil Pemadam Besar -> 130.000 -> stok 10
+Lego Rumah -> 130.000 -> stok 15
+Hotwheels -> 45.000 -> stok 50
+Figure Dinosaurus isi 5 -> 100.000 -> stok 20
+Figure Pahlawan Avengers isi 5 -> 120.000 -> stok -> 15
+
+Kategori Perempuan ->
+Barbie Kotak Satuan -> 35.000 -> stok 50
+Rumah Barbie Besar -> 200.000 -> stok 10
+Boneka Bayi Besar -> 150.000 -> stok 5
+Paket Alat Masak Dapur -> 95.000 -> stok 30
+Gerobak Eskrim Besar -> 130.000 -> stok 5
+Stiker Kecil isi 10 lembar -> 25.000 -> 100
+Stiker Besar isi 10 lembar -> 35.000 -> 100
+Paket Tas Alat Dokter -> 50.000 -> 50
+Kotak Makeup Kecil -> 35.000 -> stok 50
+Kotak Makeup Besar -> 60.000 -> stok 50
